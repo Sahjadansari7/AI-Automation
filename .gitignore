@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.env
+test_files/
+PDFs/
+Images/
+Text/
+Others/
